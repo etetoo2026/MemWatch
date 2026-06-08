@@ -7,7 +7,7 @@ Intercepts `malloc`, `calloc`, `realloc`, and `free` via `LD_PRELOAD`, tracks ev
 
 ## Quick Start
 ```bash
-git clone https://github.com/yourusername/MemWatch
+git clone https://github.com/MrHassan2027/MemWatch
 cd MemWatch
 make
 
